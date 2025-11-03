@@ -1,0 +1,48 @@
+#include <iostream>
+#include <math.h>
+using namespace std;
+class PointofRentagle
+{
+    pair<int,int> point[3];
+public:
+    //constructor
+    PointofRentagle();
+    void Enter();
+    void CheckRentagle();
+};
+double Lengthtwopoint(pair<int,int> a,pair<int,int> b)
+{
+    double sum=0;
+    sum = sqrt((b.first-a.first)*(b.first-a.first)) + sqrt((b.second-a.second)*(b.second-a.second));
+    return sum;
+}
+void PointofRentagle::CheckRentagle()
+{
+   double a = Lengthtwopoint(point[0],point[1]);    //AB
+   double b = Lengthtwopoint(point[0],point[2]);  //AC
+   double c = Lengthtwopoint(point[1],point[2]); //BC
+   if(a+b<=c || a+c<=b || b+c<=a)
+    cout << "Khong the tao thanh tam giac tu 3 dinh tren";
+   else
+    cout << "Co the tao thanh 1 tam giac tu 3 dinh tren";
+}
+void PointofRentagle::Enter()
+{
+    for(int i=0;i<3;i++)
+        cin >> point[i].first >> point[i].second;
+}
+PointofRentagle::PointofRentagle()
+{
+    for(int i=0;i<3;i++)
+    {
+        point[i].first =0;
+        point[i].second =0;
+    }
+}
+int main()
+{
+    PointofRentagle a;
+    a.Enter();
+    a.CheckRentagle();
+    return 0;
+}

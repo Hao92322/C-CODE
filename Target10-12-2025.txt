@@ -1,0 +1,7 @@
+The Day Target : 10/12/2025
+-Ôn lại lý thuyết đồ thị(chuyển đổi kiểu dữ liệu,bfs,dfs) (Done)
+-Làm bài tập SQL : 5 câu ()
+-Làm bài tập cấu trúc dữ liệu ()
+-Ôn lại kế thừa của OOP ()
+-Học 5 từ Tiếng Anh chuyên ngành (DONE) 
+---------------------Hết--------------------------

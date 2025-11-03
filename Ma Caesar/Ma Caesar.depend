@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1740919759 source:d:\new folder\ma caesar\main.cpp
+	<iostream>
+	<math.h>
+	<string.h>
+

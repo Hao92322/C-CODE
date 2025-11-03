@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1759744519 source:d:\new folder\da thuc\main.cpp
+	<iostream>
+	<sstream>
+	<vector>
+

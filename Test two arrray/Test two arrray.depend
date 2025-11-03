@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1741946626 source:d:\new folder\test two arrray\main.cpp
+	<iostream>
+	<time.h>
+	<stdlib.h>
+

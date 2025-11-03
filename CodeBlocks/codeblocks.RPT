@@ -1,0 +1,523 @@
+-------------------
+
+Error occurred on Tuesday, September 24, 2024 at 19:49:46.
+
+codeblocks.exe caused a Breakpoint at location 000000006C14A2E4 in module wxmsw313u_gcc_cb.dll.
+
+AddrPC           Params
+000000006C14A2E4 000000000081B500 000000000081B510 0000000000000001  wxmsw313u_gcc_cb.dll!wxFile::Write
+00000000709E6C67 00000000030A2B50 000000000C2CE1F8 0000000007CEE470  codeblocks.dll!FileManager::SaveUTF8
+0000000070A68DB6 000000000C2CE1F8 000000000081B840 00000000077BAC60  codeblocks.dll!TinyXML::SaveDocument
+00000000709F3DCE 000000000081B840 000000000C2CE1F8 000000000081C890  codeblocks.dll!cbSaveTinyXMLDocument
+0000000070A3ED9B 000000000081CB80 000000000C2CE1F8 000000000081CA40  codeblocks.dll!ProjectLoader::ExportTargetAsProject
+0000000070A3AC9E 000000000081CB80 000000000C2CE1F8 0000000000000000  codeblocks.dll!ProjectLoader::Save
+000000007096F08E 000000000C2CE030 000000000081CE80 000000006CDD3488  codeblocks.dll!cbProject::Save
+000000007096B168 000000000C2CE030 000000000081D650 00000000FFFFFF07  codeblocks.dll!cbProject::cbProject
+0000000070A424E6 00000000030A71C0 000000000081D650 0000000000000003  codeblocks.dll!ProjectManager::NewProject
+000000006EB4F508 0000000007042100 000000000081EED0 0000000000000000  scriptedwizard.dll!0xf508
+000000006EB4EBEE 0000000007042100 0000000000000004 000000000081EED0  scriptedwizard.dll!0xebee
+0000000070A65949 0000000007CC17A0 000000000081EAD0 000000000081EED0  codeblocks.dll!TemplateManager::NewFromTemplate
+0000000070A65899 0000000007CC17A0 0000000000000000 000000000081EED0  codeblocks.dll!TemplateManager::New
+000000000047113C 00000000030A35E0 000000000081F450 0000000000000001  codeblocks.exe!0x7113c
+0000000000470347 00000000030A35E0 00000000077BC420 000000000081F760  codeblocks.exe!0x70347
+000000006C103194 0000000000000001 000000006C260372 000000000081F760  wxmsw313u_gcc_cb.dll!wxAppConsoleBase::CallEventHandler
+000000006C260372 00000000030A8C20 000000006C260537 0000000003257990  wxmsw313u_gcc_cb.dll!wxEvtHandler::ProcessEventIfMatchesId
+000000006C260537 00000000030A35E0 00000000030A3618 000000006D153140  wxmsw313u_gcc_cb.dll!wxEventHashTable::HandleEvent
+000000006C260B8D 00000000030A35E0 0000000000000000 0000000000000000  wxmsw313u_gcc_cb.dll!wxEvtHandler::TryHereOnly
+000000006C260BFD 0000000000000000 0000000007B6CD10 0000000007B6CD10  wxmsw313u_gcc_cb.dll!wxEvtHandler::ProcessEventLocally
+000000006C260CE1 0000000007CF1810 000000006C260BFD 00000000077BC420  wxmsw313u_gcc_cb.dll!wxEvtHandler::ProcessEvent
+000000006C261E5C 0000000007B72850 000000000764E4E0 000000000274CC20  wxmsw313u_gcc_cb.dll!wxEvtHandler::ProcessPendingEvents
+000000006C1055DF 0000000000000000 0000000000010000 0000000007CC03E0  wxmsw313u_gcc_cb.dll!wxAppConsoleBase::ProcessPendingEvents
+000000006C137594 000000000081FC00 00007FF9D1779D40 0000000007CC03E0  wxmsw313u_gcc_cb.dll!wxEventLoopManual::ProcessEvents
+000000006C137671 000000000274CC20 0000000007CC03E0 0000000000000008  wxmsw313u_gcc_cb.dll!wxEventLoopManual::DoRun
+000000006C137309 0000000007B9B8F0 000000020000001C 0000000007BC1140  wxmsw313u_gcc_cb.dll!wxEventLoopBase::Run
+000000006C107F1A 000000006CDBC412 000000000274F770 000000000274F780  wxmsw313u_gcc_cb.dll!wxAppConsoleBase::MainLoop
+0000000000405422 000000000274CC20 000000006C26D6BB 00000000000C2348  codeblocks.exe!0x5422
+000000006C17FBD5 0000000000000008 0000000000000028 0000000002750600  wxmsw313u_gcc_cb.dll!wxEntryReal
+0000000000402291 0000000000400000 0000000000000000 00000000000C34CA  codeblocks.exe!0x2291
+00000000004013C7 0000000000000000 0000000000000000 0000000000000000  codeblocks.exe!0x13c7
+00000000004014CB 0000000000000000 0000000000000000 0000000000000000  codeblocks.exe!0x14cb
+00007FF9D0E47034 0000000000000000 0000000000000000 0000000000000000  KERNEL32.DLL!BaseThreadInitThunk
+00007FF9D1F62651 0000000000000000 0000000000000000 0000000000000000  ntdll.dll!RtlUserThreadStart
+
+codeblocks.exe	20.3.0.0
+ntdll.dll   	10.0.19041.1288
+KERNEL32.DLL	10.0.19041.1348
+KERNELBASE.dll	10.0.19041.1387
+msvcrt.dll  	7.0.19041.546
+COMCTL32.dll	6.10.19041.1110
+SHELL32.dll 	10.0.19041.1387
+libgcc_s_seh-1.dll
+msvcp_win.dll	10.0.19041.789
+GDI32.dll   	10.0.19041.1202
+libwinpthread-1.dll	1.0.0.0
+ucrtbase.dll	10.0.19041.789
+win32u.dll  	10.0.19041.1387
+gdi32full.dll	10.0.19041.1387
+USER32.dll  	10.0.19041.1202
+libstdc++-6.dll
+codeblocks.dll
+SHFOLDER.dll	10.0.19041.1
+wxmsw313u_gcc_cb.dll	3.1.3.0
+exchndl.dll 	0.9.1.0
+ADVAPI32.dll	10.0.19041.1052
+mgwhelp.dll 	0.9.1.0
+sechost.dll 	10.0.19041.1415
+comdlg32.dll	10.0.19041.906
+PSAPI.DLL   	10.0.19041.546
+RPCRT4.dll  	10.0.19041.1288
+combase.dll 	10.0.19041.1348
+dbghelp.dll 	10.0.17134.12
+shcore.dll  	10.0.19041.1387
+SHLWAPI.dll 	10.0.19041.1023
+VERSION.dll 	10.0.19041.546
+ole32.dll   	10.0.19041.1202
+OLEAUT32.dll	10.0.19041.985
+dbgcore.DLL 	10.0.17134.12
+OLEACC.dll  	7.2.19041.746
+WINMM.dll   	10.0.19041.546
+UxTheme.dll 	10.0.19041.1266
+WINSPOOL.DRV	10.0.19041.1288
+WSOCK32.dll 	10.0.19041.1
+WS2_32.dll  	10.0.19041.546
+IMM32.DLL   	10.0.19041.546
+CRYPTSP.dll 	10.0.19041.546
+rsaenh.dll  	10.0.19041.1052
+bcrypt.dll  	10.0.19041.1023
+CRYPTBASE.dll	10.0.19041.546
+bcryptPrimitives.dll	10.0.19041.1415
+kernel.appcore.dll	10.0.19041.546
+windows.storage.dll	10.0.19041.1387
+Wldp.dll    	10.0.19041.1320
+MSCTF.dll   	10.0.19041.1387
+SspiCli.dll 	10.0.19041.1266
+textinputframework.dll	10.0.19041.1387
+CoreMessaging.dll	10.0.19041.746
+CoreUIComponents.dll	10.0.19041.546
+ntmarta.dll 	10.0.19041.546
+wintypes.dll	10.0.19041.1348
+clbcatq.dll 	2001.12.10941.16384
+dataexchange.dll	10.0.19041.1387
+d3d11.dll   	10.0.19041.1202
+dcomp.dll   	10.0.19041.1387
+dxgi.dll    	10.0.19041.1266
+twinapi.appcore.dll	10.0.19041.964
+WindowsCodecs.dll	10.0.19041.1151
+profapi.dll 	10.0.19041.844
+msftedit.DLL	10.0.19041.1288
+TextShaping.dll
+Windows.Globalization.dll	10.0.19041.867
+bcp47mrm.dll	10.0.19041.1266
+Bcp47Langs.dll	10.0.19041.1266
+globinputhost.dll	10.0.19041.546
+abbreviations.dll
+astyle.dll
+autosave.dll
+AutoVersioning.dll
+BrowseTracker.dll
+byogames.dll
+cb_koders.dll
+Cccc.dll
+classwizard.dll
+codecompletion.dll
+codesnippets.dll
+codestat.dll
+compiler.dll
+copystrings.dll
+CppCheck.dll
+Cscope.dll
+debugger.dll
+defaultmimehandler.dll
+devpakupdater.dll
+DoxyBlocks.dll	1.7.663.8397
+DragScroll.dll
+EditorConfig.dll
+EditorTweaks.dll
+envvars.dll
+Exporter.dll
+FileManager.dll
+FortranProject.dll
+headerfixup.dll
+help_plugin.dll
+HHCTRL.OCX  	10.0.19041.746
+HexEditor.dll
+IncrementalSearch.dll
+keybinder.dll
+lib_finder.dll
+wxflatnotebook.dll
+MouseSap.dll
+NassiShneiderman.dll
+OccurrencesHighlighting.dll
+openfileslist.dll
+Profiler.dll
+ProjectOptionsManipulator.dll
+projectsimporter.dll
+RegExTestbed.dll
+ReopenEditor.dll
+rndgen.dll
+scriptedwizard.dll
+SmartIndentCpp.dll
+SmartIndentFortran.dll
+SmartIndentHDL.dll
+SmartIndentLua.dll
+SmartIndentPascal.dll
+SmartIndentPython.dll
+SmartIndentXML.dll
+SpellChecker.dll
+SymTab.dll
+ThreadSearch.dll
+wxcustombutton.dll
+todo.dll
+ToolsPlus.dll
+wxsmith.dll
+wxsmithlib.dll
+wxSmithAui.dll
+wxSmithContribItems.dll
+wxdatetimepicker.dll
+wxchartctrl.dll
+wxkwic.dll
+wxled.dll
+wxmathplot.dll
+wxspeedbutton.dll
+wximagepanel.dll
+xpmanifest.dll
+msimg32.dll 	10.0.19041.546
+DUser.dll   	10.0.19041.546
+atlthunk.dll	10.0.19041.546
+symsrv.dll  	10.0.17134.12
+CRYPT32.dll 	10.0.19041.1320
+WININET.dll 	11.0.19041.1320
+iertutil.dll	11.0.19041.1266
+ondemandconnroutehelper.dll	10.0.19041.546
+winhttp.dll 	10.0.19041.1320
+IPHLPAPI.DLL	10.0.19041.546
+mswsock.dll 	10.0.19041.546
+NSI.dll     	10.0.19041.610
+WINNSI.DLL  	10.0.19041.546
+urlmon.dll  	11.0.19041.1320
+srvcli.dll  	10.0.19041.546
+netutils.dll	10.0.19041.546
+DNSAPI.dll  	10.0.19041.1320
+rasadhlp.dll	10.0.19041.546
+fwpuclnt.dll	10.0.19041.1348
+schannel.DLL	10.0.19041.789
+mskeyprotect.dll	10.0.19041.1202
+NTASN1.dll  	10.0.19041.546
+MSASN1.dll  	10.0.19041.546
+DPAPI.DLL   	10.0.19041.546
+WINTRUST.dll	10.0.19041.1266
+cryptnet.dll	10.0.19041.906
+ncrypt.dll  	10.0.19041.662
+ncryptsslp.dll	10.0.19041.546
+
+Windows 10.0.19041
+DrMingw 0.9.1
+
+-------------------
+
+Error occurred on Tuesday, February 25, 2025 at 08:12:02.
+
+codeblocks.exe caused a Breakpoint at location 000000006C14A2E4 in module wxmsw313u_gcc_cb.dll.
+
+AddrPC           Params
+000000006C14A2E4 000000000081D530 000000000081D540 0000000000000001  wxmsw313u_gcc_cb.dll!wxFile::Write
+00000000709E6C67 00000000031A7980 0000000007DA8998 000000000C51C000  codeblocks.dll!FileManager::SaveUTF8
+0000000070A68DB6 0000000007DA8998 000000000081D870 000000000C51BAD0  codeblocks.dll!TinyXML::SaveDocument
+00000000709F3DCE 000000000081D870 0000000007DA8998 000000000081E8C0  codeblocks.dll!cbSaveTinyXMLDocument
+0000000070A3ED9B 000000000081EBB0 0000000007DA8998 000000000081EA70  codeblocks.dll!ProjectLoader::ExportTargetAsProject
+0000000070A3AC9E 000000000081EBB0 0000000007DA8998 0000000007F49770  codeblocks.dll!ProjectLoader::Save
+000000007096F08E 0000000007DA87D0 000000000081EF00 0000000000000000  codeblocks.dll!cbProject::Save
+0000000000471217 0000000003098500 000000000081F450 0000000000000001  codeblocks.exe!0x71217
+0000000000470347 0000000003098500 000000000C377660 000000000081F760  codeblocks.exe!0x70347
+000000006C103194 0000000000000001 000000006C260372 000000000081F760  wxmsw313u_gcc_cb.dll!wxAppConsoleBase::CallEventHandler
+000000006C260372 000000000333F8C0 000000006C260537 00000000032A8B20  wxmsw313u_gcc_cb.dll!wxEvtHandler::ProcessEventIfMatchesId
+000000006C260537 0000000003098500 0000000003098538 000000006D153140  wxmsw313u_gcc_cb.dll!wxEventHashTable::HandleEvent
+000000006C260B8D 0000000003098500 0000000000000000 0000000000000000  wxmsw313u_gcc_cb.dll!wxEvtHandler::TryHereOnly
+000000006C260BFD 0000000000000000 000000000C1415A0 000000000C1415A0  wxmsw313u_gcc_cb.dll!wxEvtHandler::ProcessEventLocally
+000000006C260CE1 0000000007DA41F0 000000006C260BFD 000000000C377660  wxmsw313u_gcc_cb.dll!wxEvtHandler::ProcessEvent
+000000006C261E5C 0000000007CB70A0 0000000007A27BE0 00000000027E6AA0  wxmsw313u_gcc_cb.dll!wxEvtHandler::ProcessPendingEvents
+000000006C1055DF 0000000000000000 0000000000010000 0000000007DC0C10  wxmsw313u_gcc_cb.dll!wxAppConsoleBase::ProcessPendingEvents
+000000006C137594 000000000081FC00 00007FF9D6589D40 0000000007DC0C10  wxmsw313u_gcc_cb.dll!wxEventLoopManual::ProcessEvents
+000000006C137671 00000000027E6AA0 0000000007DC0C10 0000000000000008  wxmsw313u_gcc_cb.dll!wxEventLoopManual::DoRun
+000000006C137309 0000000007C77850 000000020000001C 0000000007E49BE0  wxmsw313u_gcc_cb.dll!wxEventLoopBase::Run
+000000006C107F1A 000000006CDBC412 000000000279F4A0 000000000279F4B0  wxmsw313u_gcc_cb.dll!wxAppConsoleBase::MainLoop
+0000000000405422 00000000027E6AA0 000000006C26D6BB 00000000001022E8  codeblocks.exe!0x5422
+000000006C17FBD5 0000000000000008 0000000000000028 00000000027A02F0  wxmsw313u_gcc_cb.dll!wxEntryReal
+0000000000402291 0000000000400000 0000000000000000 000000000010346A  codeblocks.exe!0x2291
+00000000004013C7 0000000000000000 0000000000000000 0000000000000000  codeblocks.exe!0x13c7
+00000000004014CB 0000000000000000 0000000000000000 0000000000000000  codeblocks.exe!0x14cb
+00007FF9D6E37034 0000000000000000 0000000000000000 0000000000000000  KERNEL32.DLL!BaseThreadInitThunk
+00007FF9D75C2651 0000000000000000 0000000000000000 0000000000000000  ntdll.dll!RtlUserThreadStart
+
+codeblocks.exe	20.3.0.0
+ntdll.dll   	10.0.19041.1288
+KERNEL32.DLL	10.0.19041.1348
+KERNELBASE.dll	10.0.19041.1387
+msvcrt.dll  	7.0.19041.546
+COMCTL32.dll	6.10.19041.1110
+libgcc_s_seh-1.dll
+SHELL32.dll 	10.0.19041.1387
+GDI32.dll   	10.0.19041.1202
+msvcp_win.dll	10.0.19041.789
+libwinpthread-1.dll	1.0.0.0
+ucrtbase.dll	10.0.19041.789
+win32u.dll  	10.0.19041.1387
+gdi32full.dll	10.0.19041.1387
+USER32.dll  	10.0.19041.1202
+libstdc++-6.dll
+SHFOLDER.dll	10.0.19041.1
+codeblocks.dll
+wxmsw313u_gcc_cb.dll	3.1.3.0
+exchndl.dll 	0.9.1.0
+ADVAPI32.dll	10.0.19041.1052
+sechost.dll 	10.0.19041.1415
+PSAPI.DLL   	10.0.19041.546
+RPCRT4.dll  	10.0.19041.1288
+mgwhelp.dll 	0.9.1.0
+comdlg32.dll	10.0.19041.906
+combase.dll 	10.0.19041.1348
+VERSION.dll 	10.0.19041.546
+shcore.dll  	10.0.19041.1387
+SHLWAPI.dll 	10.0.19041.1023
+ole32.dll   	10.0.19041.1202
+dbghelp.dll 	10.0.17134.12
+OLEAUT32.dll	10.0.19041.985
+UxTheme.dll 	10.0.19041.1266
+OLEACC.dll  	7.2.19041.746
+WINMM.dll   	10.0.19041.546
+WINSPOOL.DRV	10.0.19041.1288
+dbgcore.DLL 	10.0.17134.12
+WSOCK32.dll 	10.0.19041.1
+WS2_32.dll  	10.0.19041.546
+IMM32.DLL   	10.0.19041.546
+CRYPTSP.dll 	10.0.19041.546
+rsaenh.dll  	10.0.19041.1052
+bcrypt.dll  	10.0.19041.1023
+CRYPTBASE.dll	10.0.19041.546
+bcryptPrimitives.dll	10.0.19041.1415
+kernel.appcore.dll	10.0.19041.546
+windows.storage.dll	10.0.19041.1387
+Wldp.dll    	10.0.19041.1320
+MSCTF.dll   	10.0.19041.1387
+SspiCli.dll 	10.0.19041.1266
+textinputframework.dll	10.0.19041.1387
+CoreUIComponents.dll	10.0.19041.546
+CoreMessaging.dll	10.0.19041.746
+ntmarta.dll 	10.0.19041.546
+wintypes.dll	10.0.19041.1348
+clbcatq.dll 	2001.12.10941.16384
+dataexchange.dll	10.0.19041.1387
+d3d11.dll   	10.0.19041.1202
+dcomp.dll   	10.0.19041.1387
+dxgi.dll    	10.0.19041.1266
+twinapi.appcore.dll	10.0.19041.964
+WindowsCodecs.dll	10.0.19041.1151
+profapi.dll 	10.0.19041.844
+msftedit.DLL	10.0.19041.1288
+TextShaping.dll
+Windows.Globalization.dll	10.0.19041.867
+bcp47mrm.dll	10.0.19041.1266
+Bcp47Langs.dll	10.0.19041.1266
+globinputhost.dll	10.0.19041.546
+abbreviations.dll
+astyle.dll
+autosave.dll
+AutoVersioning.dll
+BrowseTracker.dll
+byogames.dll
+cb_koders.dll
+Cccc.dll
+classwizard.dll
+codecompletion.dll
+codesnippets.dll
+codestat.dll
+compiler.dll
+copystrings.dll
+CppCheck.dll
+Cscope.dll
+debugger.dll
+defaultmimehandler.dll
+devpakupdater.dll
+DoxyBlocks.dll	1.7.663.8397
+DragScroll.dll
+EditorConfig.dll
+EditorTweaks.dll
+envvars.dll
+Exporter.dll
+FileManager.dll
+FortranProject.dll
+headerfixup.dll
+help_plugin.dll
+HHCTRL.OCX  	10.0.19041.746
+HexEditor.dll
+IncrementalSearch.dll
+keybinder.dll
+lib_finder.dll
+wxflatnotebook.dll
+MouseSap.dll
+NassiShneiderman.dll
+OccurrencesHighlighting.dll
+openfileslist.dll
+Profiler.dll
+ProjectOptionsManipulator.dll
+projectsimporter.dll
+RegExTestbed.dll
+ReopenEditor.dll
+rndgen.dll
+scriptedwizard.dll
+SmartIndentCpp.dll
+SmartIndentFortran.dll
+SmartIndentHDL.dll
+SmartIndentLua.dll
+SmartIndentPascal.dll
+SmartIndentPython.dll
+SmartIndentXML.dll
+SpellChecker.dll
+SymTab.dll
+ThreadSearch.dll
+wxcustombutton.dll
+todo.dll
+ToolsPlus.dll
+wxsmith.dll
+wxsmithlib.dll
+wxSmithAui.dll
+wxSmithContribItems.dll
+wxchartctrl.dll
+wxkwic.dll
+wxdatetimepicker.dll
+wxmathplot.dll
+wxled.dll
+wxspeedbutton.dll
+wximagepanel.dll
+xpmanifest.dll
+msimg32.dll 	10.0.19041.546
+DUser.dll   	10.0.19041.546
+atlthunk.dll	10.0.19041.546
+symsrv.dll  	10.0.17134.12
+CRYPT32.dll 	10.0.19041.1320
+WININET.dll 	11.0.19041.1320
+iertutil.dll	11.0.19041.1266
+ondemandconnroutehelper.dll	10.0.19041.546
+winhttp.dll 	10.0.19041.1320
+mswsock.dll 	10.0.19041.546
+IPHLPAPI.DLL	10.0.19041.546
+NSI.dll     	10.0.19041.610
+WINNSI.DLL  	10.0.19041.546
+urlmon.dll  	11.0.19041.1320
+netutils.dll	10.0.19041.546
+srvcli.dll  	10.0.19041.546
+DNSAPI.dll  	10.0.19041.1320
+rasadhlp.dll	10.0.19041.546
+fwpuclnt.dll	10.0.19041.1348
+
+Windows 10.0.19041
+DrMingw 0.9.1
+
+-------------------
+
+Error occurred on Tuesday, February 25, 2025 at 08:13:00.
+
+codeblocks.exe caused a Breakpoint at location 000000006C20A54B in module wxmsw313u_gcc_cb.dll.
+
+AddrPC           Params
+000000006C20A54B 000000000081FCA0 000000000091E7B0 0000000000000000  wxmsw313u_gcc_cb.dll!wxDDECleanUp
+000000006C199C89 0000000000906AA0 0000000000000008 0000000000000000  wxmsw313u_gcc_cb.dll!wxModule::DoCleanUpModules
+000000006C17E583 0000000000906AA0 000000006D1576B0 0000000000000008  wxmsw313u_gcc_cb.dll!wxEntryCleanup
+000000006C17E5FA 0000000000906AA0 000000006C26D6BB 00000000009922E8  wxmsw313u_gcc_cb.dll!wxUninitialize
+000000006C17FBE8 0000000000000008 0000000000000028 00000000008C0690  wxmsw313u_gcc_cb.dll!wxEntryReal
+0000000000402291 0000000000400000 0000000000000000 000000000099346A  codeblocks.exe!0x2291
+00000000004013C7 0000000000000000 0000000000000000 0000000000000000  codeblocks.exe!0x13c7
+00000000004014CB 0000000000000000 0000000000000000 0000000000000000  codeblocks.exe!0x14cb
+00007FF9D6E37034 0000000000000000 0000000000000000 0000000000000000  KERNEL32.DLL!BaseThreadInitThunk
+00007FF9D75C2651 0000000000000000 0000000000000000 0000000000000000  ntdll.dll!RtlUserThreadStart
+
+codeblocks.exe	20.3.0.0
+ntdll.dll   	10.0.19041.1288
+KERNEL32.DLL	10.0.19041.1348
+KERNELBASE.dll	10.0.19041.1387
+msvcrt.dll  	7.0.19041.546
+COMCTL32.dll	6.10.19041.1110
+libgcc_s_seh-1.dll
+SHELL32.dll 	10.0.19041.1387
+msvcp_win.dll	10.0.19041.789
+libwinpthread-1.dll	1.0.0.0
+GDI32.dll   	10.0.19041.1202
+ucrtbase.dll	10.0.19041.789
+win32u.dll  	10.0.19041.1387
+USER32.dll  	10.0.19041.1202
+gdi32full.dll	10.0.19041.1387
+libstdc++-6.dll
+SHFOLDER.dll	10.0.19041.1
+codeblocks.dll
+wxmsw313u_gcc_cb.dll	3.1.3.0
+exchndl.dll 	0.9.1.0
+ADVAPI32.dll	10.0.19041.1052
+sechost.dll 	10.0.19041.1415
+PSAPI.DLL   	10.0.19041.546
+RPCRT4.dll  	10.0.19041.1288
+mgwhelp.dll 	0.9.1.0
+comdlg32.dll	10.0.19041.906
+combase.dll 	10.0.19041.1348
+VERSION.dll 	10.0.19041.546
+shcore.dll  	10.0.19041.1387
+SHLWAPI.dll 	10.0.19041.1023
+ole32.dll   	10.0.19041.1202
+OLEAUT32.dll	10.0.19041.985
+dbghelp.dll 	10.0.17134.12
+OLEACC.dll  	7.2.19041.746
+UxTheme.dll 	10.0.19041.1266
+WINMM.dll   	10.0.19041.546
+WINSPOOL.DRV	10.0.19041.1288
+WSOCK32.dll 	10.0.19041.1
+WS2_32.dll  	10.0.19041.546
+dbgcore.DLL 	10.0.17134.12
+IMM32.DLL   	10.0.19041.546
+CRYPTSP.dll 	10.0.19041.546
+rsaenh.dll  	10.0.19041.1052
+bcrypt.dll  	10.0.19041.1023
+CRYPTBASE.dll	10.0.19041.546
+bcryptPrimitives.dll	10.0.19041.1415
+kernel.appcore.dll	10.0.19041.546
+windows.storage.dll	10.0.19041.1387
+Wldp.dll    	10.0.19041.1320
+MSCTF.dll   	10.0.19041.1387
+SspiCli.dll 	10.0.19041.1266
+DUser.dll   	10.0.19041.546
+atlthunk.dll	10.0.19041.546
+TextShaping.dll
+textinputframework.dll	10.0.19041.1387
+CoreUIComponents.dll	10.0.19041.546
+CoreMessaging.dll	10.0.19041.746
+ntmarta.dll 	10.0.19041.546
+wintypes.dll	10.0.19041.1348
+symsrv.dll  	10.0.17134.12
+CRYPT32.dll 	10.0.19041.1320
+WININET.dll 	11.0.19041.1320
+iertutil.dll	11.0.19041.1266
+profapi.dll 	10.0.19041.844
+ondemandconnroutehelper.dll	10.0.19041.546
+winhttp.dll 	10.0.19041.1320
+mswsock.dll 	10.0.19041.546
+IPHLPAPI.DLL	10.0.19041.546
+NSI.dll     	10.0.19041.610
+WINNSI.DLL  	10.0.19041.546
+urlmon.dll  	11.0.19041.1320
+srvcli.dll  	10.0.19041.546
+netutils.dll	10.0.19041.546
+DNSAPI.dll  	10.0.19041.1320
+rasadhlp.dll	10.0.19041.546
+fwpuclnt.dll	10.0.19041.1348
+
+Windows 10.0.19041
+DrMingw 0.9.1
+
+-------------------
+
+Error occurred on Friday, October 31, 2025 at 21:11:56.
+
+codeblocks.exe caused an Access Violation at location 0000000008DC7978 in module wxsmithlib.dll Reading from location 0000000000000340.
+
+AddrPC           Params
+0000000008DC7978 0000000000000000 000000000CFB2570 00000000000027F2  wxsmithlib.dll!wxsResourceTree::InvalidateItemData
+0000000008DC7EF9 000000000CFB2570 0000000008744470 0000000008744470  wxsmithlib.dll!wxsResourceTreeItemData::~wxsResourceTreeItemData
+0000000008DC7A34 000000000CFB2570 0000000008744470 00000000008196A0  wxsmithlib.dll!wxsResourceTree::OnPopupMenu

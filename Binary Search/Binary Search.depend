@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1752022512 source:d:\new folder\binary search\main.cpp
+	<iostream>
+	<bits/stdc++.h>
+

@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1739931314 source:d:\new folder\quan ly movie\main.cpp
+	<iostream>
+	<stdio.h>
+	<string.h>
+

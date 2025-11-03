@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1760585537 source:d:\new folder\luyen do thi\main.cpp
+	<iostream>
+	<vector>
+	<cstring>
+	<queue>
+

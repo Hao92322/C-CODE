@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1743156669 source:d:\new folder\test so bieu  dien ieee754\main.cpp
+	<stdio.h>
+	<stdint.h>
+
